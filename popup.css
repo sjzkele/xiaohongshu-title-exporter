@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #242428;
+  background: #f7f7f8;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; width: 380px; }
+main { padding: 20px; }
+.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.logo {
+  display: grid; place-items: center; width: 42px; height: 42px;
+  border-radius: 13px; color: white; font-size: 20px; font-weight: 800;
+  background: linear-gradient(145deg, #ff4256, #ff2442);
+  box-shadow: 0 7px 18px #ff244233;
+}
+h1 { margin: 0; font-size: 18px; }
+.brand p { margin: 3px 0 0; color: #8a8a91; font-size: 12px; }
+.card {
+  margin-bottom: 12px; padding: 14px; border: 1px solid #ececef;
+  border-radius: 14px; background: white;
+}
+label { font-size: 13px; }
+.search-card > label { display: block; margin-bottom: 9px; font-weight: 650; }
+.input-row { display: flex; gap: 8px; }
+input[type="text"], input:not([type]) {
+  min-width: 0; flex: 1; height: 38px; padding: 0 11px;
+  border: 1px solid #dedee3; border-radius: 9px; outline: 0; font-size: 14px;
+}
+input:focus { border-color: #ff2442; box-shadow: 0 0 0 3px #ff244212; }
+button {
+  border: 0; border-radius: 10px; cursor: pointer; font-weight: 650;
+  transition: transform .12s, opacity .12s;
+}
+button:active { transform: scale(.98); }
+button:disabled { cursor: not-allowed; opacity: .45; }
+.secondary { padding: 0 14px; color: #ff2442; background: #fff0f2; }
+.hint, #detail { margin: 9px 0 0; color: #898990; font-size: 12px; line-height: 1.5; }
+.status-card { background: linear-gradient(150deg, white, #fff9fa); }
+.status-line { display: flex; align-items: center; gap: 7px; font-size: 13px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #b8b8bd; }
+.dot.running { background: #20b26b; box-shadow: 0 0 0 4px #20b26b1b; }
+.count { display: flex; align-items: baseline; gap: 6px; margin: 15px 0 9px; }
+.count b { font-size: 34px; line-height: 1; }
+.count span { color: #8a8a91; font-size: 12px; }
+.progress { overflow: hidden; height: 5px; border-radius: 9px; background: #ededf0; }
+.progress i { display: block; width: 0; height: 100%; background: #ff2442; transition: width .25s; }
+.primary, .danger { width: 100%; height: 44px; font-size: 14px; }
+.primary { color: white; background: #ff2442; box-shadow: 0 7px 18px #ff24422c; }
+.danger { color: #ff2442; background: #fff0f2; }
+.hidden { display: none; }
+.formats { display: flex; align-items: center; gap: 11px; margin-top: 14px; color: #76767d; font-size: 11px; }
+.formats label { display: flex; align-items: center; gap: 3px; font-size: 11px; }
+.formats input { accent-color: #ff2442; }
+.error { min-height: 15px; margin: 10px 2px 0; color: #d6293e; font-size: 12px; line-height: 1.4; }

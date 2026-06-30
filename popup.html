@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小红书标题提取器</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <span class="logo">书</span>
+      <div>
+        <h1>标题提取器</h1>
+        <p>公开笔记 · 本地整理</p>
+      </div>
+    </div>
+
+    <section class="card search-card">
+      <label for="keyword">账号昵称或小红书号</label>
+      <div class="input-row">
+        <input id="keyword" autocomplete="off" placeholder="例如：石家庄财税小李">
+        <button id="search" class="secondary">查找</button>
+      </div>
+      <p class="hint">在打开的页面选择正确账号并进入主页。</p>
+    </section>
+
+    <section class="card status-card">
+      <div class="status-line">
+        <span id="dot" class="dot"></span>
+        <strong id="status">等待开始</strong>
+      </div>
+      <div class="count"><b id="count">0</b><span>篇标题</span></div>
+      <div class="progress"><i id="progress"></i></div>
+      <p id="detail">打开目标账号主页后，即可开始采集。</p>
+    </section>
+
+    <button id="start" class="primary">开始提取当前账号</button>
+    <button id="stop" class="danger hidden">停止并导出</button>
+
+    <div class="formats">
+      <span>自动导出</span>
+      <label><input type="checkbox" id="csv" checked> Excel（CSV）</label>
+      <label><input type="checkbox" id="txt" checked> 文本文档</label>
+    </div>
+    <p id="error" class="error"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

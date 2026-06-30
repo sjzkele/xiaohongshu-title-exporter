@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "小红书标题提取器",
+  "version": "1.0.0",
+  "description": "按昵称或小红书号查找账号，提取其公开笔记标题并导出文档。",
+  "permissions": ["storage", "tabs", "downloads"],
+  "host_permissions": ["https://www.xiaohongshu.com/*"],
+  "action": {
+    "default_title": "小红书标题提取器",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.xiaohongshu.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
